@@ -120,6 +120,16 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 hello-world         latest              fce289e99eb9        3 weeks ago         1.84kB
 
 
+abdus@abdus-HP-EliteBook-8460p:~$ docker container ls --all
+
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      PORTS               
+NAMES
+
+a0f76fda0377        hello-world         "/hello"            13 minutes ago      Exited (0) 13 minutes ago                       
+
+trusting_bhaskara
+
+
 By these we successfully installed docker in Ubuntu 18.04 LTS
 
 
