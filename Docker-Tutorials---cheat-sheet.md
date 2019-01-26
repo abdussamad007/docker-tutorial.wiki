@@ -28,34 +28,34 @@ docker container ls --all
 
 docker container ls -aq
 
-# List stacks or apps
+## List stacks or apps
 
 docker stack ls                                            
 
-# Run the specified Compose file
+## Run the specified Compose file
 
 docker stack deploy -c <composefile> <appname>  
 
-# List running services associated with an app
+## List running services associated with an app
 
 docker service ls                 
 
-# List tasks associated with an app
+## List tasks associated with an app
 
 docker service ps <service>                  
 
-# Inspect task or container
+## Inspect task or container
 
 docker inspect <task or container>                   
 
-# List container IDs
+## List container IDs
 
 docker container ls -q                                      
 
-# Tear down an application
+## Tear down an application
 
 docker stack rm <appname>                             
 
-# Take down a single node swarm from the manager
+## Take down a single node swarm from the manager
 
 docker swarm leave --force      
